@@ -1,18 +1,19 @@
 # Coverage
 
-Weekly crawl of 2026-11-16: 294 races, 464 events, 55 courses published (12%).
+Weekly crawl of 2026-11-23: 294 races, 464 events, 55 courses published (12%).
 
 | Status | Events | Meaning |
 | --- | ---: | --- |
-| ok | 45 | Course found; length within 3% of the race distance. |
+| ok | 44 | Course found; length within 3% of the race distance. |
 | warn | 10 | Course found; check it (length within 8%, or joined from part of a larger map). |
+| stale | 1 | File from an earlier crawl; the latest crawl did not confirm it. |
 | unsupported | 341 | Only a map type the crawler cannot read (PDF, image, Strava, ...). |
-| no-source | 30 | No course map found on the organizer's site. |
+| no-source | 29 | No course map found on the organizer's site. |
 | no-match | 20 | Maps found, but no line matches the race distance. |
-| reject | 3 | A line matches, but it failed a check. |
-| error | 15 | The site could not be read (robots.txt, blocked, or down). |
+| reject | 2 | A line matches, but it failed a check. |
+| error | 17 | The site could not be read (robots.txt, blocked, or down). |
 
-Map types on pages without a readable course: image 279, pdf 211, googlemaps 82, mapmyrun 40, plotaroute 13, ridewithgps 12, garmin 12, strava 5, arcgis 3, onthegomap 1.
+Map types on pages without a readable course: image 278, pdf 207, googlemaps 81, mapmyrun 39, plotaroute 13, garmin 12, ridewithgps 10, strava 5, arcgis 3, onthegomap 1.
 
 ## Not covered yet
 
@@ -58,7 +59,7 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | CA | [Oakland Marathon](https://oaklandmarathon.com/races/half/) | Half Marathon | unsupported | only image, mapmyrun, pdf |
 | CA | [OC Marathon](https://ocmarathon.com/hoag-oc-5k/) | 5K | unsupported | only image |
 | CA | [OC Marathon](https://ocmarathon.com/half-marathon/) | Marathon | no-match | no line near 42.20 km in https://www.google.com/maps/d/kml?mid=1JPnNxSqBMYc3B6aN-fd4fBlcAvxPD7I&forcekml=1 |
-| CA | [Oceanside Turkey Trot](https://www.sandiegorunningco.com/sdrc_events/oside-turkey-trot/) | 5K | unsupported | only googlemaps, image, mapmyrun |
+| CA | [Oceanside Turkey Trot](https://www.sandiegorunningco.com/sdrc_events/oside-turkey-trot/) | 5K | unsupported | only googlemaps, image |
 | CA | [Rock 'n' Roll San Diego](https://www.runrocknroll.com/events/san-diego/course-overview) | Half Marathon | unsupported | only image, pdf |
 | CA | [Rock 'n' Roll San Diego](https://www.runrocknroll.com/events/san-diego/course-overview) | Marathon | unsupported | only image, pdf |
 | CA | [Rose Bowl Half Marathon](https://www.mccourtfoundation.org/event/rose-bowl-half-5k/course/) | Half Marathon | unsupported | only image, pdf |
@@ -68,8 +69,8 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | CA | [The San Francisco Marathon](https://www.thesfmarathon.com/1st-half-marathon/) | 1st Half Marathon (Bridge Half) | unsupported | only googlemaps, image, pdf |
 | CA | [The San Francisco Marathon](https://www.thesfmarathon.com/2nd-half-marathon/) | 2nd Half Marathon (City Half) | unsupported | only googlemaps, image |
 | CA | [The San Francisco Marathon](https://www.thesfmarathon.com/full-marathon/) | Marathon | unsupported | only googlemaps, image |
-| CA | [The San Francisco Marathon](https://www.thesfmarathon.com/5k-races-overview/) | Saturday 5K | unsupported | only googlemaps, image, pdf |
-| CA | [The San Francisco Marathon](https://www.thesfmarathon.com/5k-races-overview/) | Sunday 5K | unsupported | only googlemaps, image, pdf |
+| CA | [The San Francisco Marathon](https://www.thesfmarathon.com/5k-races-overview/) | Saturday 5K | unsupported | only image, pdf |
+| CA | [The San Francisco Marathon](https://www.thesfmarathon.com/5k-races-overview/) | Sunday 5K | unsupported | only image, pdf |
 | CA | [Shamrock'n Half Marathon](https://shamrocknhalf.com/runner-information/) | 10K | unsupported | only image, pdf |
 | CA | [Shamrock'n Half Marathon](https://shamrocknhalf.com/runner-information/) | 5K | unsupported | only image, pdf |
 | CA | [Shamrock'n Half Marathon](https://shamrocknhalf.com/runner-information/) | Half Marathon | unsupported | only image, pdf |
@@ -153,7 +154,7 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | IN | [Fort4Fitness Fall Festival](https://www.fort4fitness.org/fall-festival/4-mile-walk-run) | 4 Mile | no-match | no line near 6.44 km in https://www.google.com/maps/d/kml?mid=1YHh2zMA59-VYhTYIt5hMootOF1dyGP0&forcekml=1 |
 | IN | [CNO Financial Indianapolis Monumental Marathon](https://monumentalmarathon.com/races/cno-financial-indianapolis-monumental-marathon/) | Marathon | unsupported | only pdf |
 | IN | [IU Health 500 Festival Mini-Marathon](https://www.indymini.com/p/mini-marathon/participantinfo/maps) | Half Marathon | unsupported | only image, pdf |
-| KS | [Garmin Olathe Marathon](https://ozrun.org/course-maps/) | Half Marathon | unsupported | only image |
+| KS | [Garmin Olathe Marathon](https://ozrun.org/) | Half Marathon | error | disallowed by robots.txt: https://ozrun.org/course-maps/; disallowed by robots.txt: https://ozrun.org/ |
 | KS | [Prairie Fire Fall Marathon](https://wichitasports.com/events/prairie-fire-race-series/) | Half Marathon | error | HTTP 403: https://wichitasports.com/events/prairie-fire-race-series/ |
 | KY | [Kentucky Derby Festival miniMarathon & Marathon](https://derbyfestivalmarathon.com/course-details/) | Marathon | unsupported | only image, pdf |
 | KY | [Kentucky Derby Festival miniMarathon & Marathon](https://derbyfestivalmarathon.com/course-details/) | miniMarathon | unsupported | only image, pdf |
@@ -171,7 +172,7 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | MA | [Cambridge Half Marathon](https://runsignup.com/Race/CambridgeHalfMarathon/Page/Course-Map) | Half Marathon | unsupported | only googlemaps, image |
 | MA | [Harborside Half Marathon & 5K](https://harborsidehalf.com/race-details/) | Half Marathon | unsupported | only googlemaps, image, pdf, strava |
 | MA | [Harpoon 5-Miler](https://runsignup.com/Race/MA/Boston/Harpoon5Miler) | 5 Miles | no-source | no course map on https://runsignup.com/Race/Harpoon5Miler/Page/Course-Safety-On-Course, https://runsignup.com/Race/MA/Boston/Harpoon5Miler |
-| MA | [Hingham Turkey Trot](https://www.hinghamturkeytrot.com/) | 5K | unsupported | only googlemaps, pdf |
+| MA | [Hingham Turkey Trot](https://www.hinghamturkeytrot.com/) | 5K | unsupported | only googlemaps |
 | MA | [New Bedford Half Marathon](https://millenniumrunning.com/newbedfordhalfmarathon/) | Half Marathon | unsupported | only garmin, googlemaps, image |
 | MA | [Newton Turkey Trot](https://runsignup.com/Race/NewtonTurkeyTrot/Page/RaceandCourseInformation) | 5K | unsupported | only googlemaps, image |
 | MA | [Gobble Gobble Gobble](https://www.srr.org/gobble) | 4 Miler | unsupported | only googlemaps, image |
@@ -270,11 +271,11 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | NY | [Great Cow Harbor 10K](https://www.cowharborrace.com/) | 10K | no-source | no course map on https://www.cowharborrace.com/ |
 | NY | [Liverpool Turkey Trot](https://www.liverpoolturkeytrot.com/race-courses) | 5K | unsupported | only pdf |
 | NY | [Mountain Goat Run](https://www.mountaingoatrun.org/Race/MountainGoatRun/Page/Course-Info) | 10 Mile | unsupported | only googlemaps, image |
-| NY | [TCS New York City Marathon](https://www.nyrr.org/tcsnycmarathon) | Abbott Dash to the Finish Line 5K | reject | length 5.47 km is +9.5% off target |
+| NY | [TCS New York City Marathon](https://www.nyrr.org/tcsnycmarathon) | Abbott Dash to the Finish Line 5K | unsupported | only googlemaps |
 | NY | [Mastercard New York Mini 10K](https://www.nyrr.org/races-and-events/2026/mastercard-new-york-mini-10k-womens-race) | 10K | unsupported | only googlemaps |
 | NY | [United Airlines NYC Half](https://www.nyrr.org/races-and-events/2026/united-airlines-nyc-half) | Half Marathon | unsupported | only googlemaps |
 | NY | [Citizens Queens 10K](https://webassets.nyrr.org/nyrrwebsiteassets/CTZQNS26_MapCourse_051326_RD8.pdf) | 10K | unsupported | only googlemaps, pdf |
-| NY | [Race to Deliver 4M to Benefit God's Love We Deliver](https://www.nyrr.org/races-and-events/2026/race-to-deliver-4m-to-benefit-gods-love-we-deliver) | 4 Mile | unsupported | only googlemaps, pdf |
+| NY | [Race to Deliver 4M to Benefit God's Love We Deliver](https://www.nyrr.org/races-and-events/2026/race-to-deliver-4m-to-benefit-gods-love-we-deliver) | 4 Mile | unsupported | only googlemaps |
 | NY | [Fleet Feet Rochester Half Marathon](https://www.rochestermarathon.com/race-weekend/course-maps) | Half Marathon | unsupported | only image, mapmyrun |
 | NY | [Run as One 4M Presented by JPMorgan Chase](https://webassets.nyrr.org/nyrrwebsiteassets/RunAsOne26_MapRun_031126_RD3%201.pdf) | 4 Mile | unsupported | only googlemaps, pdf |
 | NY | [NYRR Staten Island Half](https://webassets.nyrr.org/nyrrwebsiteassets/SIH25_Map_092625_M2%201.pdf) | Half Marathon | unsupported | only googlemaps, pdf |
@@ -362,8 +363,8 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | RI | [Rhode Island Half Marathon & 5K](https://runsignup.com/Race/RIHalf5K/Page-2) | Half Marathon | unsupported | only image, mapmyrun |
 | SC | [Turkey Day Run & Gobble Wobble 5K](https://www.turkeydayrun.com/race-details/) | 5K | unsupported | only image |
 | SC | [Cooper River Bridge Run](https://bridgerun.com/maps-2/) | 10K | unsupported | only image, pdf |
-| SC | [TreesUpstate Turkey Day Run](https://runsignup.com/Race/SC/Greenville/TreesGreenvilleTurkeyDay8k) | 5K Run & Walk | unsupported | only arcgis, image, pdf, ridewithgps |
-| SC | [TreesUpstate Turkey Day Run](https://runsignup.com/Race/SC/Greenville/TreesGreenvilleTurkeyDay8k) | 8K | unsupported | only arcgis, image, pdf, ridewithgps |
+| SC | [TreesUpstate Turkey Day Run](https://runsignup.com/Race/SC/Greenville/TreesGreenvilleTurkeyDay8k) | 5K Run & Walk | unsupported | only arcgis, image, ridewithgps |
+| SC | [TreesUpstate Turkey Day Run](https://runsignup.com/Race/SC/Greenville/TreesGreenvilleTurkeyDay8k) | 8K | unsupported | only arcgis, image, ridewithgps |
 | SC | [Kiawah Island Marathon](https://kiawahresort.com/recreation/kiawah-island-marathon/course/) | Half Marathon | unsupported | only image, pdf |
 | SC | [Kiawah Island Marathon](https://kiawahresort.com/recreation/kiawah-island-marathon/course/) | Marathon | unsupported | only image, pdf |
 | SC | [Myrtle Beach Marathon](https://mbmarathon.com/maps-elevevations/) | 5K | no-match | no line near 5.00 km in https://www.google.com/maps/d/kml?mid=15ZriaUQfoVwDKTJ26nqD9cjKvZkKHso&forcekml=1 |
@@ -405,13 +406,13 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | VA | [Crawlin' Crab Half Marathon](https://crawlincrabhalf.com/crawlin-crab-half-marathon/) | Half Marathon | unsupported | only image, pdf |
 | VA | [YMCA Turkey Trot (Fredericksburg)](https://runsignup.com/Race/AnnualYMCATurkeyTrotVA/Page/Course-Maps) | 5K | unsupported | only googlemaps, image, pdf |
 | VA | [Marine Corps Marathon](https://www.marinemarathon.com/events/marine-corps-marathon) | Marathon | unsupported | only image, pdf |
-| VA | [Ukrop's Monument Avenue 10K](https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/10k-course/) | 10K | unsupported | only googlemaps, image, mapmyrun, pdf, ridewithgps |
+| VA | [Ukrop's Monument Avenue 10K](https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/10k-course/) | 10K | unsupported | only googlemaps, image, mapmyrun, pdf |
 | VA | [Chartway Norfolk Harbor Half Marathon Weekend](https://norfolkharborhalf.com/5k/) | 5K | unsupported | only image, pdf |
 | VA | [Chartway Norfolk Harbor Half Marathon Weekend](https://norfolkharborhalf.com/half-marathon/) | Half Marathon | unsupported | only image, pdf |
 | VA | [Allianz Richmond Marathon](https://www.richmondmarathon.org/race-weekend/course-information/8k-course/) | 8K | unsupported | only image, pdf, ridewithgps |
 | VA | [Allianz Richmond Marathon](https://www.richmondmarathon.org/race-weekend/course-information/half-marathon-course/) | Half Marathon | unsupported | only image, pdf, ridewithgps |
 | VA | [Allianz Richmond Marathon](https://www.richmondmarathon.org/race-weekend/course-information/marathon-course/) | Marathon | unsupported | only image, pdf, ridewithgps |
-| VA | [Virginia Credit Union River City Half](https://www.sportsbackers.org/event/rivercityhalf/) | Half Marathon | unsupported | only googlemaps, image, mapmyrun, pdf, ridewithgps |
+| VA | [Virginia Credit Union River City Half](https://www.sportsbackers.org/event/rivercityhalf/) | Half Marathon | unsupported | only googlemaps, image, mapmyrun, pdf |
 | VA | [Yuengling Shamrock Marathon Weekend](https://www.shamrockmarathon.com/8k/) | 8K | unsupported | only image |
 | VA | [Yuengling Shamrock Marathon Weekend](https://www.shamrockmarathon.com/halfmarathon/) | Half Marathon | unsupported | only image |
 | VA | [Yuengling Shamrock Marathon Weekend](https://www.shamrockmarathon.com/marathon/) | Marathon | unsupported | only image |
@@ -428,4 +429,4 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | WI | [Bellin Run](https://www.bellinrun.com/event-information) | 10K | no-source | no course map on https://www.bellinrun.com/, https://www.bellinrun.com/event-information, https://www.bellinrun.com/results-records/course-records |
 | WI | [Bellin Run](https://www.bellinrun.com/event-information) | 5K | no-source | no course map on https://www.bellinrun.com/, https://www.bellinrun.com/event-information, https://www.bellinrun.com/results-records/course-records |
 | WI | [Madison Marathon](https://www.madisonmarathon.org/) | Marathon | no-source | no course map on https://www.madisonmarathon.org/ |
-| WI | [Milwaukee Lakefront Marathon](https://www.milwaukeelakefrontmarathon.org/marathon-map) | Marathon | no-source | no course map on https://www.milwaukeelakefrontmarathon.org/, https://www.milwaukeelakefrontmarathon.org/marathon-map |
+| WI | [Milwaukee Lakefront Marathon](https://www.milwaukeelakefrontmarathon.org/) | Marathon | error | disallowed by robots.txt: https://www.milwaukeelakefrontmarathon.org/marathon-map; disallowed by robots.txt: https://www.milwaukeelakefrontmarathon.org/ |

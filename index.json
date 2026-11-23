@@ -782,11 +782,10 @@
   "finishers_year": 2025,
   "page": "https://www.sandiegorunningco.com/sdrc_events/oside-turkey-trot/",
   "status": "unsupported",
-  "detail": "only googlemaps, image, mapmyrun",
+  "detail": "only googlemaps, image",
   "found": [
    "googlemaps",
-   "image",
-   "mapmyrun"
+   "image"
   ]
  },
  {
@@ -972,9 +971,8 @@
   "finishers_year": 2025,
   "page": "https://www.thesfmarathon.com/5k-races-overview/",
   "status": "unsupported",
-  "detail": "only googlemaps, image, pdf",
+  "detail": "only image, pdf",
   "found": [
-   "googlemaps",
    "image",
    "pdf"
   ]
@@ -992,9 +990,8 @@
   "finishers_year": 2025,
   "page": "https://www.thesfmarathon.com/5k-races-overview/",
   "status": "unsupported",
-  "detail": "only googlemaps, image, pdf",
+  "detail": "only image, pdf",
   "found": [
-   "googlemaps",
    "image",
    "pdf"
   ]
@@ -2697,12 +2694,9 @@
   "distance_m": 21097.0,
   "finishers": 1110,
   "finishers_year": 2025,
-  "page": "https://ozrun.org/course-maps/",
-  "status": "unsupported",
-  "detail": "only image",
-  "found": [
-   "image"
-  ]
+  "page": "https://ozrun.org/",
+  "status": "error",
+  "detail": "disallowed by robots.txt: https://ozrun.org/course-maps/; disallowed by robots.txt: https://ozrun.org/"
  },
  {
   "race": "prairie-fire-wichita",
@@ -3023,22 +3017,22 @@
   "finishers_year": 2025,
   "page": "https://www.baa.org/races/boston-marathon/the-course/",
   "status": "ok",
-  "detail": "joined from 261 of 263 pieces of the map",
+  "detail": "joined from 271 of 273 pieces of the map",
   "file": "courses/ma/boston-marathon/marathon.gpx",
   "source": {
    "kind": "osm",
    "url": "https://www.openstreetmap.org/relation/11680552",
    "page": "races.yaml"
   },
-  "length_m": 42228.5,
+  "length_m": 42228.2,
   "length_error_pct": 0.08,
-  "method": "chain:261/263",
+  "method": "chain:271/273",
   "oriented_by": "markers",
-  "geometry_sha256": "ff2feedc8498ead86079d89ceed54e26f64c0161a3bd6c0aafb871e87c037105",
+  "geometry_sha256": "406f7ac2fdc9b6e946db52a7dd1b34b8815c6a6d84d349466a9ddc007aca1241",
   "pipeline": 2,
-  "retrieved": "2026-11-16",
-  "ascent_m": 257.3,
-  "descent_m": 396.0
+  "retrieved": "2026-11-23",
+  "ascent_m": 253.3,
+  "descent_m": 392.1
  },
  {
   "race": "boston-run-to-remember",
@@ -3240,10 +3234,9 @@
   "finishers_year": 2025,
   "page": "https://www.hinghamturkeytrot.com/",
   "status": "unsupported",
-  "detail": "only googlemaps, pdf",
+  "detail": "only googlemaps",
   "found": [
-   "googlemaps",
-   "pdf"
+   "googlemaps"
   ]
  },
  {
@@ -5278,8 +5271,11 @@
   "finishers": 10777,
   "finishers_year": 2025,
   "page": "https://www.nyrr.org/tcsnycmarathon",
-  "status": "reject",
-  "detail": "length 5.47 km is +9.5% off target"
+  "status": "unsupported",
+  "detail": "only googlemaps",
+  "found": [
+   "googlemaps"
+  ]
  },
  {
   "race": "new-york-city-marathon",
@@ -5293,23 +5289,26 @@
   "finishers": 59226,
   "finishers_year": 2025,
   "page": "https://www.nyrr.org/tcsnycmarathon",
-  "status": "ok",
-  "detail": "5 straight segment(s) over 1.5 km, longest 4.7 km at km 26.0",
+  "status": "stale",
+  "detail": "only googlemaps (kept the course read 2026-11-06)",
+  "found": [
+   "googlemaps"
+  ],
   "file": "courses/ny/new-york-city-marathon/marathon.gpx",
   "source": {
    "kind": "mymaps",
    "url": "https://www.google.com/maps/d/kml?mid=1pHIR8TGIl2liF3A2oR52Z1RPPi_una0&forcekml=1",
    "page": "https://www.nyrr.org/tcsnycmarathon/the-course"
   },
+  "retrieved": "2026-11-06",
   "length_m": 42361.1,
   "length_error_pct": 0.39,
+  "ascent_m": 207.7,
+  "descent_m": 215.1,
   "method": "line",
   "oriented_by": "markers",
   "geometry_sha256": "3322579cd8823559442af7b3143068b8dc42d210bfb01631920cef4fc16d0f0f",
-  "pipeline": 2,
-  "retrieved": "2026-11-06",
-  "ascent_m": 207.7,
-  "descent_m": 215.1
+  "pipeline": 2
  },
  {
   "race": "new-york-mini-10k",
@@ -5379,10 +5378,9 @@
   "finishers_year": 2024,
   "page": "https://www.nyrr.org/races-and-events/2026/race-to-deliver-4m-to-benefit-gods-love-we-deliver",
   "status": "unsupported",
-  "detail": "only googlemaps, pdf",
+  "detail": "only googlemaps",
   "found": [
-   "googlemaps",
-   "pdf"
+   "googlemaps"
   ]
  },
  {
@@ -7526,11 +7524,10 @@
   "finishers_year": 2025,
   "page": "https://runsignup.com/Race/SC/Greenville/TreesGreenvilleTurkeyDay8k",
   "status": "unsupported",
-  "detail": "only arcgis, image, pdf, ridewithgps",
+  "detail": "only arcgis, image, ridewithgps",
   "found": [
    "arcgis",
    "image",
-   "pdf",
    "ridewithgps"
   ]
  },
@@ -7547,11 +7544,10 @@
   "finishers_year": 2025,
   "page": "https://runsignup.com/Race/SC/Greenville/TreesGreenvilleTurkeyDay8k",
   "status": "unsupported",
-  "detail": "only arcgis, image, pdf, ridewithgps",
+  "detail": "only arcgis, image, ridewithgps",
   "found": [
    "arcgis",
    "image",
-   "pdf",
    "ridewithgps"
   ]
  },
@@ -8635,13 +8631,12 @@
   "finishers_year": 2025,
   "page": "https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/10k-course/",
   "status": "unsupported",
-  "detail": "only googlemaps, image, mapmyrun, pdf, ridewithgps",
+  "detail": "only googlemaps, image, mapmyrun, pdf",
   "found": [
    "googlemaps",
    "image",
    "mapmyrun",
-   "pdf",
-   "ridewithgps"
+   "pdf"
   ]
  },
  {
@@ -8755,13 +8750,12 @@
   "finishers_year": 2025,
   "page": "https://www.sportsbackers.org/event/rivercityhalf/",
   "status": "unsupported",
-  "detail": "only googlemaps, image, mapmyrun, pdf, ridewithgps",
+  "detail": "only googlemaps, image, mapmyrun, pdf",
   "found": [
    "googlemaps",
    "image",
    "mapmyrun",
-   "pdf",
-   "ridewithgps"
+   "pdf"
   ]
  },
  {
@@ -9120,8 +9114,8 @@
   "distance_m": 42195.0,
   "finishers": 1592,
   "finishers_year": 2025,
-  "page": "https://www.milwaukeelakefrontmarathon.org/marathon-map",
-  "status": "no-source",
-  "detail": "no course map on https://www.milwaukeelakefrontmarathon.org/, https://www.milwaukeelakefrontmarathon.org/marathon-map"
+  "page": "https://www.milwaukeelakefrontmarathon.org/",
+  "status": "error",
+  "detail": "disallowed by robots.txt: https://www.milwaukeelakefrontmarathon.org/marathon-map; disallowed by robots.txt: https://www.milwaukeelakefrontmarathon.org/"
  }
 ]
