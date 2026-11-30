@@ -1,19 +1,19 @@
 # Coverage
 
-Weekly crawl of 2026-11-23: 294 races, 464 events, 55 courses published (12%).
+Weekly crawl of 2026-11-30: 294 races, 464 events, 55 courses published (12%).
 
 | Status | Events | Meaning |
 | --- | ---: | --- |
-| ok | 44 | Course found; length within 3% of the race distance. |
+| ok | 42 | Course found; length within 3% of the race distance. |
 | warn | 10 | Course found; check it (length within 8%, or joined from part of a larger map). |
-| stale | 1 | File from an earlier crawl; the latest crawl did not confirm it. |
-| unsupported | 341 | Only a map type the crawler cannot read (PDF, image, Strava, ...). |
-| no-source | 29 | No course map found on the organizer's site. |
+| stale | 3 | File from an earlier crawl; the latest crawl did not confirm it. |
+| unsupported | 339 | Only a map type the crawler cannot read (PDF, image, Strava, ...). |
+| no-source | 32 | No course map found on the organizer's site. |
 | no-match | 20 | Maps found, but no line matches the race distance. |
 | reject | 2 | A line matches, but it failed a check. |
-| error | 17 | The site could not be read (robots.txt, blocked, or down). |
+| error | 16 | The site could not be read (robots.txt, blocked, or down). |
 
-Map types on pages without a readable course: image 278, pdf 207, googlemaps 81, mapmyrun 39, plotaroute 13, garmin 12, ridewithgps 10, strava 5, arcgis 3, onthegomap 1.
+Map types on pages without a readable course: image 278, pdf 205, googlemaps 82, mapmyrun 38, plotaroute 13, garmin 12, ridewithgps 10, strava 5, arcgis 3, onthegomap 1.
 
 ## Not covered yet
 
@@ -241,8 +241,8 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | NC | [CPI Security Charlotte Turkey Trot](https://www.cltturkeytrot.com/course-details) | 5K | no-source | no course map on https://www.cltturkeytrot.com/, https://www.cltturkeytrot.com/course-details |
 | NC | [CPI Security Charlotte Turkey Trot](https://www.cltturkeytrot.com/course-details) | 8K | no-source | no course map on https://www.cltturkeytrot.com/, https://www.cltturkeytrot.com/course-details |
 | NC | [Trophy Trot 5K](https://event.racereach.com/trophy-trot/) | 5K | unsupported | only googlemaps, image |
-| NC | [Novant Health Wilmington Marathon](https://wilmingtonncmarathon.com/half-marathon/) | Half Marathon | unsupported | only pdf |
-| NC | [Novant Health Wilmington Marathon](https://wilmingtonncmarathon.com/full-marathon/) | Marathon | unsupported | only pdf |
+| NC | [Novant Health Wilmington Marathon](https://wilmingtonncmarathon.com/half-marathon/) | Half Marathon | unsupported | only image |
+| NC | [Novant Health Wilmington Marathon](https://wilmingtonncmarathon.com/full-marathon/) | Marathon | unsupported | only image |
 | NC | [Turkey Strut 5K](https://runsignup.com/Race/NC/WinstonSalem/JRCTurkeyStrut5K) | 5K | unsupported | only image, pdf |
 | ND | [Essentia Health Fargo Marathon](https://fargomarathon.com/) | 10K | no-source | no course map on https://fargomarathon.com/ |
 | ND | [Essentia Health Fargo Marathon](https://fargomarathon.com/) | 5K | no-source | no course map on https://fargomarathon.com/ |
@@ -252,7 +252,7 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | NE | [Lincoln Marathon](https://www.lincolnmarathon.org/details/) | Marathon | unsupported | only image |
 | NE | [YMCA of Lincoln Turkey Trot](https://www.ymcalincoln.org/events/ymca-lincoln-turkey-trot) | 5K | no-source | no course map on https://www.ymcalincoln.org/events/ymca-lincoln-turkey-trot |
 | NJ | [Atlantic City Marathon](https://www.acraceseries.com/course) | Half Marathon | unsupported | only image, pdf |
-| NJ | [Belmar Five Mile Run](https://runsignup.com/Race/BelmarFiveMileRun/Page-33) | 5 Mile | unsupported | only image, mapmyrun |
+| NJ | [Belmar Five Mile Run](https://runsignup.com/Race/BelmarFiveMileRun/Page-33) | 5 Mile | unsupported | only googlemaps, image |
 | NJ | [Jersey City Marathon](https://www.jerseycitymarathon.com/) | Half Marathon | unsupported | only googlemaps |
 | NJ | [Jersey City Marathon](https://www.jerseycitymarathon.com/) | Marathon | unsupported | only googlemaps |
 | NJ | [Mercer County Turkey Trot](https://www.mercercountyturkeytrot.com/course-map) | 5K | unsupported | only image, pdf |
@@ -423,10 +423,10 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | VA | [Wicked 10K Weekend](https://wicked10k.com/5k/) | 5K | unsupported | only image, pdf |
 | VT | [Half Marathon Unplugged](https://www.runvermont.org/half-marathon-unplugged/course-map/) | Half Marathon | unsupported | only image |
 | VT | [M&T Bank Vermont City Marathon](https://www.runvermont.org/vermont-city-marathon-relay/course-map/) | Marathon | unsupported | only image, pdf |
-| WA | [UW Medicine Seattle Marathon](https://www.seattlemarathon.org/) | Half Marathon | unsupported | only image |
-| WA | [UW Medicine Seattle Marathon](https://www.seattlemarathon.org/) | Marathon | unsupported | only image |
+| WA | [UW Medicine Seattle Marathon](https://www.seattlemarathon.org/) | Half Marathon | no-source | no course map on https://www.seattlemarathon.org/ |
+| WA | [UW Medicine Seattle Marathon](https://www.seattlemarathon.org/) | Marathon | no-source | no course map on https://www.seattlemarathon.org/ |
 | WA | [St. Patrick's Day Dash](https://stpatsdash.com/race-info/) | 5K | unsupported | only pdf |
 | WI | [Bellin Run](https://www.bellinrun.com/event-information) | 10K | no-source | no course map on https://www.bellinrun.com/, https://www.bellinrun.com/event-information, https://www.bellinrun.com/results-records/course-records |
 | WI | [Bellin Run](https://www.bellinrun.com/event-information) | 5K | no-source | no course map on https://www.bellinrun.com/, https://www.bellinrun.com/event-information, https://www.bellinrun.com/results-records/course-records |
 | WI | [Madison Marathon](https://www.madisonmarathon.org/) | Marathon | no-source | no course map on https://www.madisonmarathon.org/ |
-| WI | [Milwaukee Lakefront Marathon](https://www.milwaukeelakefrontmarathon.org/) | Marathon | error | disallowed by robots.txt: https://www.milwaukeelakefrontmarathon.org/marathon-map; disallowed by robots.txt: https://www.milwaukeelakefrontmarathon.org/ |
+| WI | [Milwaukee Lakefront Marathon](https://www.milwaukeelakefrontmarathon.org/marathon-map) | Marathon | no-source | no course map on https://www.milwaukeelakefrontmarathon.org/, https://www.milwaukeelakefrontmarathon.org/marathon-map |

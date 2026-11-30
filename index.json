@@ -3016,23 +3016,23 @@
   "finishers": 28487,
   "finishers_year": 2025,
   "page": "https://www.baa.org/races/boston-marathon/the-course/",
-  "status": "ok",
-  "detail": "joined from 271 of 273 pieces of the map",
+  "status": "stale",
+  "detail": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502 (kept the course read 2026-11-23)",
   "file": "courses/ma/boston-marathon/marathon.gpx",
   "source": {
    "kind": "osm",
    "url": "https://www.openstreetmap.org/relation/11680552",
    "page": "races.yaml"
   },
+  "retrieved": "2026-11-23",
   "length_m": 42228.2,
   "length_error_pct": 0.08,
+  "ascent_m": 253.3,
+  "descent_m": 392.1,
   "method": "chain:271/273",
   "oriented_by": "markers",
   "geometry_sha256": "406f7ac2fdc9b6e946db52a7dd1b34b8815c6a6d84d349466a9ddc007aca1241",
-  "pipeline": 2,
-  "retrieved": "2026-11-23",
-  "ascent_m": 253.3,
-  "descent_m": 392.1
+  "pipeline": 2
  },
  {
   "race": "boston-run-to-remember",
@@ -4570,23 +4570,23 @@
   "finishers": 2641,
   "finishers_year": 2025,
   "page": "https://runsignup.com/Race/WrightsvilleBeachTurkeyTrot/Page/Course",
-  "status": "ok",
-  "detail": "mymaps map",
+  "status": "stale",
+  "detail": "elevation lookup failed: Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502 (kept the course read 2026-11-06)",
   "file": "courses/nc/cape-fear-habitat-turkey-trot/5k.gpx",
   "source": {
    "kind": "mymaps",
    "url": "https://www.google.com/maps/d/kml?mid=1F1zwvrrOgPLxuOf-kezG1bHIMOa0Moc&forcekml=1",
    "page": "races.yaml"
   },
+  "retrieved": "2026-11-06",
   "length_m": 5069.4,
   "length_error_pct": 1.39,
+  "ascent_m": 35.7,
+  "descent_m": 35.9,
   "method": "line",
   "oriented_by": "markers",
   "geometry_sha256": "f4601a00c125799497ca750a9cd53e655c6ef03a374fd7967333664532f97fef",
-  "pipeline": 2,
-  "retrieved": "2026-11-06",
-  "ascent_m": 35.7,
-  "descent_m": 35.9
+  "pipeline": 2
  },
  {
   "race": "charlotte-marathon",
@@ -4707,9 +4707,9 @@
   "finishers_year": 2025,
   "page": "https://wilmingtonncmarathon.com/half-marathon/",
   "status": "unsupported",
-  "detail": "only pdf",
+  "detail": "only image",
   "found": [
-   "pdf"
+   "image"
   ]
  },
  {
@@ -4725,9 +4725,9 @@
   "finishers_year": 2025,
   "page": "https://wilmingtonncmarathon.com/full-marathon/",
   "status": "unsupported",
-  "detail": "only pdf",
+  "detail": "only image",
   "found": [
-   "pdf"
+   "image"
   ]
  },
  {
@@ -4892,10 +4892,10 @@
   "finishers_year": 2025,
   "page": "https://runsignup.com/Race/BelmarFiveMileRun/Page-33",
   "status": "unsupported",
-  "detail": "only image, mapmyrun",
+  "detail": "only googlemaps, image",
   "found": [
-   "image",
-   "mapmyrun"
+   "googlemaps",
+   "image"
   ]
  },
  {
@@ -9016,11 +9016,8 @@
   "finishers": 4632,
   "finishers_year": 2025,
   "page": "https://www.seattlemarathon.org/",
-  "status": "unsupported",
-  "detail": "only image",
-  "found": [
-   "image"
-  ]
+  "status": "no-source",
+  "detail": "no course map on https://www.seattlemarathon.org/"
  },
  {
   "race": "seattle-marathon",
@@ -9034,11 +9031,8 @@
   "finishers": 2470,
   "finishers_year": 2025,
   "page": "https://www.seattlemarathon.org/",
-  "status": "unsupported",
-  "detail": "only image",
-  "found": [
-   "image"
-  ]
+  "status": "no-source",
+  "detail": "no course map on https://www.seattlemarathon.org/"
  },
  {
   "race": "st-patricks-day-dash-seattle",
@@ -9114,8 +9108,8 @@
   "distance_m": 42195.0,
   "finishers": 1592,
   "finishers_year": 2025,
-  "page": "https://www.milwaukeelakefrontmarathon.org/",
-  "status": "error",
-  "detail": "disallowed by robots.txt: https://www.milwaukeelakefrontmarathon.org/marathon-map; disallowed by robots.txt: https://www.milwaukeelakefrontmarathon.org/"
+  "page": "https://www.milwaukeelakefrontmarathon.org/marathon-map",
+  "status": "no-source",
+  "detail": "no course map on https://www.milwaukeelakefrontmarathon.org/, https://www.milwaukeelakefrontmarathon.org/marathon-map"
  }
 ]
