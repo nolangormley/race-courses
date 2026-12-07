@@ -2318,11 +2318,12 @@
   "finishers_year": 2025,
   "page": "https://www.honolulumarathon.org/our-events/kalakaua-merrie-mile",
   "status": "unsupported",
-  "detail": "only garmin, image, pdf",
+  "detail": "only garmin, image, pdf, strava",
   "found": [
    "garmin",
    "image",
-   "pdf"
+   "pdf",
+   "strava"
   ]
  },
  {
@@ -2338,11 +2339,11 @@
   "finishers_year": 2025,
   "page": "https://www.honolulumarathon.org/key-information/course-description",
   "status": "unsupported",
-  "detail": "only garmin, image, pdf",
+  "detail": "only image, pdf, strava",
   "found": [
-   "garmin",
    "image",
-   "pdf"
+   "pdf",
+   "strava"
   ]
  },
  {
@@ -2358,11 +2359,12 @@
   "finishers_year": 2025,
   "page": "https://www.honolulumarathon.org/our-events/start-to-park-10k",
   "status": "unsupported",
-  "detail": "only garmin, image, pdf",
+  "detail": "only garmin, image, pdf, strava",
   "found": [
    "garmin",
    "image",
-   "pdf"
+   "pdf",
+   "strava"
   ]
  },
  {
@@ -2614,7 +2616,7 @@
   "finishers_year": 2025,
   "page": "https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map",
   "status": "no-source",
-  "detail": "no course map on https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map, https://www.drumstickdash.org/, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Corral-Map, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Entertainment, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Map"
+  "detail": "no course map on https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map, https://www.drumstickdash.org/, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Map"
  },
  {
   "race": "drumstick-dash",
@@ -2629,7 +2631,7 @@
   "finishers_year": 2025,
   "page": "https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map",
   "status": "no-source",
-  "detail": "no course map on https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map, https://www.drumstickdash.org/, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Corral-Map, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Entertainment, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Map"
+  "detail": "no course map on https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map, https://www.drumstickdash.org/, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Map"
  },
  {
   "race": "fort4fitness-fall-festival",
@@ -3017,7 +3019,7 @@
   "finishers_year": 2025,
   "page": "https://www.baa.org/races/boston-marathon/the-course/",
   "status": "stale",
-  "detail": "Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502 (kept the course read 2026-11-23)",
+  "detail": "elevation lookup failed: Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502 (kept the course read 2026-11-23)",
   "file": "courses/ma/boston-marathon/marathon.gpx",
   "source": {
    "kind": "osm",
@@ -4031,8 +4033,11 @@
   "finishers": 1331,
   "finishers_year": 2025,
   "page": "https://www.tcmevents.org/alleventsandraces/hotdash",
-  "status": "no-source",
-  "detail": "no course map on https://www.tcmevents.org/alleventsandraces/hotdash"
+  "status": "unsupported",
+  "detail": "only image",
+  "found": [
+   "image"
+  ]
  },
  {
   "race": "stars-and-strides-minneapolis",
@@ -4570,23 +4575,23 @@
   "finishers": 2641,
   "finishers_year": 2025,
   "page": "https://runsignup.com/Race/WrightsvilleBeachTurkeyTrot/Page/Course",
-  "status": "stale",
-  "detail": "elevation lookup failed: Server error '502 Bad Gateway' for url 'https://overpass-api.de/api/interpreter'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502 (kept the course read 2026-11-06)",
+  "status": "ok",
+  "detail": "mymaps map",
   "file": "courses/nc/cape-fear-habitat-turkey-trot/5k.gpx",
   "source": {
    "kind": "mymaps",
    "url": "https://www.google.com/maps/d/kml?mid=1F1zwvrrOgPLxuOf-kezG1bHIMOa0Moc&forcekml=1",
    "page": "races.yaml"
   },
-  "retrieved": "2026-11-06",
-  "length_m": 5069.4,
-  "length_error_pct": 1.39,
-  "ascent_m": 35.7,
-  "descent_m": 35.9,
+  "length_m": 5108.7,
+  "length_error_pct": 2.17,
   "method": "line",
   "oriented_by": "markers",
-  "geometry_sha256": "f4601a00c125799497ca750a9cd53e655c6ef03a374fd7967333664532f97fef",
-  "pipeline": 2
+  "geometry_sha256": "2e0924b99f15d64f3b32d589affec685b45c3ab5f2b977e7a0388c600567e98f",
+  "pipeline": 2,
+  "retrieved": "2026-12-07",
+  "ascent_m": 38.7,
+  "descent_m": 38.9
  },
  {
   "race": "charlotte-marathon",
@@ -4600,12 +4605,8 @@
   "finishers": 1867,
   "finishers_year": 2025,
   "page": "https://charlottesports.org/event/charlotte-marathon/runner-info/",
-  "status": "unsupported",
-  "detail": "only image, mapmyrun",
-  "found": [
-   "image",
-   "mapmyrun"
-  ]
+  "status": "no-source",
+  "detail": "no course map on https://charlottesports.org/event/charlotte-marathon/, https://charlottesports.org/event/charlotte-marathon/runner-info/"
  },
  {
   "race": "charlotte-marathon",
@@ -4619,12 +4620,8 @@
   "finishers": 5494,
   "finishers_year": 2025,
   "page": "https://charlottesports.org/event/charlotte-marathon/runner-info/",
-  "status": "unsupported",
-  "detail": "only image, mapmyrun",
-  "found": [
-   "image",
-   "mapmyrun"
-  ]
+  "status": "no-source",
+  "detail": "no course map on https://charlottesports.org/event/charlotte-marathon/, https://charlottesports.org/event/charlotte-marathon/runner-info/"
  },
  {
   "race": "charlotte-marathon",
@@ -4638,12 +4635,8 @@
   "finishers": 2649,
   "finishers_year": 2025,
   "page": "https://charlottesports.org/event/charlotte-marathon/runner-info/",
-  "status": "unsupported",
-  "detail": "only image, mapmyrun",
-  "found": [
-   "image",
-   "mapmyrun"
-  ]
+  "status": "no-source",
+  "detail": "no course map on https://charlottesports.org/event/charlotte-marathon/, https://charlottesports.org/event/charlotte-marathon/runner-info/"
  },
  {
   "race": "charlotte-turkey-trot",
@@ -5930,9 +5923,10 @@
   "finishers_year": 2025,
   "page": "https://thanksgivingdayrace.com/race/western-southern-10k/",
   "status": "unsupported",
-  "detail": "only image",
+  "detail": "only image, pdf",
   "found": [
-   "image"
+   "image",
+   "pdf"
   ]
  },
  {
@@ -5948,9 +5942,10 @@
   "finishers_year": 2025,
   "page": "https://thanksgivingdayrace.com/race/tdr-5k/",
   "status": "unsupported",
-  "detail": "only image",
+  "detail": "only image, pdf",
   "found": [
-   "image"
+   "image",
+   "pdf"
   ]
  },
  {
@@ -8444,8 +8439,11 @@
   "finishers": 1319,
   "finishers_year": 2025,
   "page": "https://www.utahvalleymarathon.com/utah-valley-marathon-info/utah-valley-marathon-map",
-  "status": "no-source",
-  "detail": "no course map on https://www.utahvalleymarathon.com/, https://www.utahvalleymarathon.com/utah-10k-race-info/10k-in-utah-map, https://www.utahvalleymarathon.com/utah-valley-half-marathon/utah-half-marathon-map, https://www.utahvalleymarathon.com/utah-valley-marathon-info/utah-valley-marathon-map"
+  "status": "unsupported",
+  "detail": "only image",
+  "found": [
+   "image"
+  ]
  },
  {
   "race": "arlington-turkey-trot",
@@ -8629,15 +8627,9 @@
   "distance_m": 10000.0,
   "finishers": 18169,
   "finishers_year": 2025,
-  "page": "https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/10k-course/",
-  "status": "unsupported",
-  "detail": "only googlemaps, image, mapmyrun, pdf",
-  "found": [
-   "googlemaps",
-   "image",
-   "mapmyrun",
-   "pdf"
-  ]
+  "page": "https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/",
+  "status": "error",
+  "detail": "disallowed by robots.txt: https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/10k-course/; disallowed by robots.txt: https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/"
  },
  {
   "race": "norfolk-harbor-half-marathon",
@@ -8749,14 +8741,8 @@
   "finishers": 1365,
   "finishers_year": 2025,
   "page": "https://www.sportsbackers.org/event/rivercityhalf/",
-  "status": "unsupported",
-  "detail": "only googlemaps, image, mapmyrun, pdf",
-  "found": [
-   "googlemaps",
-   "image",
-   "mapmyrun",
-   "pdf"
-  ]
+  "status": "error",
+  "detail": "disallowed by robots.txt: https://www.sportsbackers.org/event/rivercityhalf/"
  },
  {
   "race": "shamrock-marathon",

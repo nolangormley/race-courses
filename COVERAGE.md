@@ -1,19 +1,19 @@
 # Coverage
 
-Weekly crawl of 2026-11-30: 294 races, 464 events, 55 courses published (12%).
+Weekly crawl of 2026-12-07: 294 races, 464 events, 55 courses published (12%).
 
 | Status | Events | Meaning |
 | --- | ---: | --- |
-| ok | 42 | Course found; length within 3% of the race distance. |
+| ok | 43 | Course found; length within 3% of the race distance. |
 | warn | 10 | Course found; check it (length within 8%, or joined from part of a larger map). |
-| stale | 3 | File from an earlier crawl; the latest crawl did not confirm it. |
-| unsupported | 339 | Only a map type the crawler cannot read (PDF, image, Strava, ...). |
-| no-source | 32 | No course map found on the organizer's site. |
+| stale | 2 | File from an earlier crawl; the latest crawl did not confirm it. |
+| unsupported | 336 | Only a map type the crawler cannot read (PDF, image, Strava, ...). |
+| no-source | 33 | No course map found on the organizer's site. |
 | no-match | 20 | Maps found, but no line matches the race distance. |
 | reject | 2 | A line matches, but it failed a check. |
-| error | 16 | The site could not be read (robots.txt, blocked, or down). |
+| error | 18 | The site could not be read (robots.txt, blocked, or down). |
 
-Map types on pages without a readable course: image 278, pdf 205, googlemaps 82, mapmyrun 38, plotaroute 13, garmin 12, ridewithgps 10, strava 5, arcgis 3, onthegomap 1.
+Map types on pages without a readable course: image 275, pdf 205, googlemaps 80, mapmyrun 33, plotaroute 13, garmin 11, ridewithgps 10, strava 8, arcgis 3, onthegomap 1.
 
 ## Not covered yet
 
@@ -135,9 +135,9 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | GA | [Running of the Turkeys 5K](https://runsignup.com/Race/GA/Roswell/runningoftheturkeysga) | 5K | unsupported | only image |
 | GA | [Enmarket Savannah Bridge Run](https://runsignup.com/Race/GA/Savannah/SAVBridgeRun) | 5K | unsupported | only googlemaps, image |
 | HI | [The Hapalua - Hawaii's Half Marathon](https://www.thehapalua.com/key-information/course-description) | Half Marathon | unsupported | only image, pdf, strava |
-| HI | [JAL Honolulu Marathon](https://www.honolulumarathon.org/our-events/kalakaua-merrie-mile) | Kalakaua Merrie Mile | unsupported | only garmin, image, pdf |
-| HI | [JAL Honolulu Marathon](https://www.honolulumarathon.org/key-information/course-description) | Marathon | unsupported | only garmin, image, pdf |
-| HI | [JAL Honolulu Marathon](https://www.honolulumarathon.org/our-events/start-to-park-10k) | Start to Park 10K | unsupported | only garmin, image, pdf |
+| HI | [JAL Honolulu Marathon](https://www.honolulumarathon.org/our-events/kalakaua-merrie-mile) | Kalakaua Merrie Mile | unsupported | only garmin, image, pdf, strava |
+| HI | [JAL Honolulu Marathon](https://www.honolulumarathon.org/key-information/course-description) | Marathon | unsupported | only image, pdf, strava |
+| HI | [JAL Honolulu Marathon](https://www.honolulumarathon.org/our-events/start-to-park-10k) | Start to Park 10K | unsupported | only garmin, image, pdf, strava |
 | HI | [The Kauai Marathon & Half Marathon](https://thekauaimarathon.com/the-race/the-course/) | Half Marathon | unsupported | only image, mapmyrun |
 | IA | [Quad-City Times Bix 7](https://bix7.com/course-map/) | Bix 7 | unsupported | only image |
 | IL | [Bank of America Chicago 13.1](https://www.chicago13point1.com/event-information/participant-information/course/) | Half Marathon | unsupported | only image, pdf |
@@ -149,8 +149,8 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | IL | [Christie Clinic Illinois Marathon](https://illinoismarathon.com/course-info/) | 5K | unsupported | only image, pdf |
 | IL | [Christie Clinic Illinois Marathon](https://illinoismarathon.com/course-info/) | Half Marathon | unsupported | only image, pdf |
 | IL | [Bank of America Shamrock Shuffle](https://www.shamrockshuffle.com/shufflers/course/) | 8K | unsupported | only image, pdf |
-| IN | [Wheeler Mission Drumstick Dash](https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map) | 2.6 Mile Mini Gobbler | no-source | no course map on https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map, https://www.drumstickdash.org/, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Corral-Map, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Entertainment, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Map |
-| IN | [Wheeler Mission Drumstick Dash](https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map) | 4.3 Mile Full Gobbler | no-source | no course map on https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map, https://www.drumstickdash.org/, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Corral-Map, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Entertainment, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Map |
+| IN | [Wheeler Mission Drumstick Dash](https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map) | 2.6 Mile Mini Gobbler | no-source | no course map on https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map, https://www.drumstickdash.org/, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Map |
+| IN | [Wheeler Mission Drumstick Dash](https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map) | 4.3 Mile Full Gobbler | no-source | no course map on https://runsignup.com/Race/DrumstickDashIndy/Page/Course-Map, https://www.drumstickdash.org/, https://www.drumstickdash.org/Race/DrumstickDashIndy/Page/Course-Map |
 | IN | [Fort4Fitness Fall Festival](https://www.fort4fitness.org/fall-festival/4-mile-walk-run) | 4 Mile | no-match | no line near 6.44 km in https://www.google.com/maps/d/kml?mid=1YHh2zMA59-VYhTYIt5hMootOF1dyGP0&forcekml=1 |
 | IN | [CNO Financial Indianapolis Monumental Marathon](https://monumentalmarathon.com/races/cno-financial-indianapolis-monumental-marathon/) | Marathon | unsupported | only pdf |
 | IN | [IU Health 500 Festival Mini-Marathon](https://www.indymini.com/p/mini-marathon/participantinfo/maps) | Half Marathon | unsupported | only image, pdf |
@@ -210,7 +210,7 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | MN | [Grandma's Marathon](https://grandmasmarathon.com/the-marathon/william-a-irvin-5k/) | William A. Irvin 5K | unsupported | only image, pdf |
 | MN | [Milk Run](https://www.mnstatefair.org/kickoff-to-summer/milk-run) | 5K | unsupported | only image, pdf |
 | MN | [Turkey Day 5K](https://www.tcmevents.org/alleventsandraces/turkeyday/turkeyday5k) | 5K | unsupported | only googlemaps, image, pdf |
-| MN | [North Start (formerly Hot Dash)](https://www.tcmevents.org/alleventsandraces/hotdash) | 5K | no-source | no course map on https://www.tcmevents.org/alleventsandraces/hotdash |
+| MN | [North Start (formerly Hot Dash)](https://www.tcmevents.org/alleventsandraces/hotdash) | 5K | unsupported | only image |
 | MN | [Stars and Strides Minneapolis](https://www.minnesotarunningseries.com/starsandstridesminneapolis) | 5K | unsupported | only image |
 | MN | [Tonka Turkey Trot](https://www.minnetonkaschools.org/district/partners/booster/turkey-trot/map) | 5K | unsupported | only mapmyrun |
 | MN | [Turkey Trot St. Paul](https://www.minnesotarunningseries.com/turkey-trot-st-paul) | 10K | no-source | no course map on https://www.minnesotarunningseries.com/turkey-trot-st-paul |
@@ -235,9 +235,9 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | MS | [Keesler Federal Mississippi Gulf Coast Marathon](https://runsignup.com/Race/MSGulfCoastMarathon/Page/5-K) | 5K | unsupported | only image, plotaroute |
 | MS | [Keesler Federal Mississippi Gulf Coast Marathon](https://runsignup.com/Race/MSGulfCoastMarathon/Page/SundayRaceCourses) | Half Marathon | unsupported | only image, plotaroute |
 | MT | [Missoula Marathon](https://www.missoulamarathon.org/events/marathon/) | Marathon | unsupported | only image |
-| NC | [Novant Health Charlotte Marathon](https://charlottesports.org/event/charlotte-marathon/runner-info/) | 5K | unsupported | only image, mapmyrun |
-| NC | [Novant Health Charlotte Marathon](https://charlottesports.org/event/charlotte-marathon/runner-info/) | Half Marathon | unsupported | only image, mapmyrun |
-| NC | [Novant Health Charlotte Marathon](https://charlottesports.org/event/charlotte-marathon/runner-info/) | Marathon | unsupported | only image, mapmyrun |
+| NC | [Novant Health Charlotte Marathon](https://charlottesports.org/event/charlotte-marathon/runner-info/) | 5K | no-source | no course map on https://charlottesports.org/event/charlotte-marathon/, https://charlottesports.org/event/charlotte-marathon/runner-info/ |
+| NC | [Novant Health Charlotte Marathon](https://charlottesports.org/event/charlotte-marathon/runner-info/) | Half Marathon | no-source | no course map on https://charlottesports.org/event/charlotte-marathon/, https://charlottesports.org/event/charlotte-marathon/runner-info/ |
+| NC | [Novant Health Charlotte Marathon](https://charlottesports.org/event/charlotte-marathon/runner-info/) | Marathon | no-source | no course map on https://charlottesports.org/event/charlotte-marathon/, https://charlottesports.org/event/charlotte-marathon/runner-info/ |
 | NC | [CPI Security Charlotte Turkey Trot](https://www.cltturkeytrot.com/course-details) | 5K | no-source | no course map on https://www.cltturkeytrot.com/, https://www.cltturkeytrot.com/course-details |
 | NC | [CPI Security Charlotte Turkey Trot](https://www.cltturkeytrot.com/course-details) | 8K | no-source | no course map on https://www.cltturkeytrot.com/, https://www.cltturkeytrot.com/course-details |
 | NC | [Trophy Trot 5K](https://event.racereach.com/trophy-trot/) | 5K | unsupported | only googlemaps, image |
@@ -295,8 +295,8 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | OH | [Bockfest 5K](https://flyingpigmarathon.com/tql-beer-series/event/bockfest-5k) | 5K | no-match | no line near 5.00 km in https://www.google.com/maps/d/kml?mid=1gaQGU9ApEWwlynJzdobaq2Uy_AeIKMg&forcekml=1 |
 | OH | [Americana Festival 5K](https://runsignup.com/Race/OH/Centerville/Americana5k) | 5K | unsupported | only mapmyrun |
 | OH | [Chagrin Falls Booster Club 5K Turkey Trot](https://runsignup.com/Race/OH/ChagrinFalls/ChagrinBoostersTurkeyTrot5K) | 5K | unsupported | only googlemaps, image |
-| OH | [Western & Southern Thanksgiving Day Race](https://thanksgivingdayrace.com/race/western-southern-10k/) | 10K | unsupported | only image |
-| OH | [Western & Southern Thanksgiving Day Race](https://thanksgivingdayrace.com/race/tdr-5k/) | 5K | unsupported | only image |
+| OH | [Western & Southern Thanksgiving Day Race](https://thanksgivingdayrace.com/race/western-southern-10k/) | 10K | unsupported | only image, pdf |
+| OH | [Western & Southern Thanksgiving Day Race](https://thanksgivingdayrace.com/race/tdr-5k/) | 5K | unsupported | only image, pdf |
 | OH | [University Hospitals Cleveland Marathon](https://www.clevelandmarathon.com/races/10k.aspx) | 10K | unsupported | only image, pdf, ridewithgps |
 | OH | [University Hospitals Cleveland Marathon](https://www.clevelandmarathon.com/races/5k.aspx) | 5K | unsupported | only image, pdf, ridewithgps |
 | OH | [University Hospitals Cleveland Marathon](https://www.clevelandmarathon.com/races/half-marathon.aspx) | Half Marathon | unsupported | only image, pdf, ridewithgps |
@@ -396,7 +396,7 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | UT | [REVEL Big Cottonwood](https://results.laurelt.com/bcm/info?tab=course) | Marathon | unsupported | only googlemaps, image |
 | UT | [Salt Lake City Marathon](https://runsignup.com/Race/saltlakecitymarathon/Page/Course-Maps) | Marathon | unsupported | only googlemaps, image, mapmyrun, pdf |
 | UT | [St. George Marathon](https://www.sgcityutah.gov/activity/special_events/st._george_marathon/marathon_information.php) | Marathon | unsupported | only googlemaps, image, pdf |
-| UT | [Utah Valley Marathon](https://www.utahvalleymarathon.com/utah-valley-marathon-info/utah-valley-marathon-map) | Marathon | no-source | no course map on https://www.utahvalleymarathon.com/, https://www.utahvalleymarathon.com/utah-10k-race-info/10k-in-utah-map, https://www.utahvalleymarathon.com/utah-valley-half-marathon/utah-half-marathon-map, https://www.utahvalleymarathon.com/utah-valley-marathon-info/utah-valley-marathon-map |
+| UT | [Utah Valley Marathon](https://www.utahvalleymarathon.com/utah-valley-marathon-info/utah-valley-marathon-map) | Marathon | unsupported | only image |
 | VA | [Arlington Turkey Trot 5K](https://runsignup.com/Race/ArlingtonVATurkeyTrot5K/Page/Course-Map) | 5K | unsupported | only googlemaps, image |
 | VA | [Army Ten-Miler](https://www.armytenmiler.com/live-race-info/course/) | 10 Mile | unsupported | only image |
 | VA | [Getem Services Big Blue 5K](https://www.bigblue5k.com/big-blue-5k/) | 5K | unsupported | only image, pdf |
@@ -406,13 +406,13 @@ A traced GPX in `manual/` can cover any of these; see the README.
 | VA | [Crawlin' Crab Half Marathon](https://crawlincrabhalf.com/crawlin-crab-half-marathon/) | Half Marathon | unsupported | only image, pdf |
 | VA | [YMCA Turkey Trot (Fredericksburg)](https://runsignup.com/Race/AnnualYMCATurkeyTrotVA/Page/Course-Maps) | 5K | unsupported | only googlemaps, image, pdf |
 | VA | [Marine Corps Marathon](https://www.marinemarathon.com/events/marine-corps-marathon) | Marathon | unsupported | only image, pdf |
-| VA | [Ukrop's Monument Avenue 10K](https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/10k-course/) | 10K | unsupported | only googlemaps, image, mapmyrun, pdf |
+| VA | [Ukrop's Monument Avenue 10K](https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/) | 10K | error | disallowed by robots.txt: https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/10k-course/; disallowed by robots.txt: https://www.sportsbackers.org/event/ukrops-monument-avenue-10k/ |
 | VA | [Chartway Norfolk Harbor Half Marathon Weekend](https://norfolkharborhalf.com/5k/) | 5K | unsupported | only image, pdf |
 | VA | [Chartway Norfolk Harbor Half Marathon Weekend](https://norfolkharborhalf.com/half-marathon/) | Half Marathon | unsupported | only image, pdf |
 | VA | [Allianz Richmond Marathon](https://www.richmondmarathon.org/race-weekend/course-information/8k-course/) | 8K | unsupported | only image, pdf, ridewithgps |
 | VA | [Allianz Richmond Marathon](https://www.richmondmarathon.org/race-weekend/course-information/half-marathon-course/) | Half Marathon | unsupported | only image, pdf, ridewithgps |
 | VA | [Allianz Richmond Marathon](https://www.richmondmarathon.org/race-weekend/course-information/marathon-course/) | Marathon | unsupported | only image, pdf, ridewithgps |
-| VA | [Virginia Credit Union River City Half](https://www.sportsbackers.org/event/rivercityhalf/) | Half Marathon | unsupported | only googlemaps, image, mapmyrun, pdf |
+| VA | [Virginia Credit Union River City Half](https://www.sportsbackers.org/event/rivercityhalf/) | Half Marathon | error | disallowed by robots.txt: https://www.sportsbackers.org/event/rivercityhalf/ |
 | VA | [Yuengling Shamrock Marathon Weekend](https://www.shamrockmarathon.com/8k/) | 8K | unsupported | only image |
 | VA | [Yuengling Shamrock Marathon Weekend](https://www.shamrockmarathon.com/halfmarathon/) | Half Marathon | unsupported | only image |
 | VA | [Yuengling Shamrock Marathon Weekend](https://www.shamrockmarathon.com/marathon/) | Marathon | unsupported | only image |
